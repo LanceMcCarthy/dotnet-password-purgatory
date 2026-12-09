@@ -217,7 +217,7 @@ public class Check
         {
             Message = "Password must contain at least one upper case German Umlaut (examples: Ä, Ü, Ö)",
             InfuriationLevel = InfuriationLevel.Ridiculous,
-            Validator = (un, pwd) => Regex.Match(pwd, @"/[ÄÜÖ\u1e9e]/").Success
+            Validator = (un, pwd) => Regex.Match(pwd, @"[ÄÜÖ\u1e9e]").Success
         },
         //new()
         //{
